@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Alerta de calidad del aire: niveles altos de contaminacion en el aire."
+}
+
+Ejemplo 2:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Semáforo fuera de servicio y daño en el alumbrado público en la intersección principal de la avenida."
+}

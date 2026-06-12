@@ -1,0 +1,12 @@
+Es fundamental que las comunidades cuenten con plataformas tecnológicas para
+ registrar incidencias, ya que democratiza la participación ciudadana y 
+ agiliza la respuesta de las autoridades locales. Herramientas de este tipo 
+ permiten mapear en tiempo real problemas críticos en la ciudad, desde fallas 
+ de infraestructura urbana hasta alertas ambientales como picos de contaminación 
+ o mala calidad del aire en zonas específicas. Al centralizar esta información a 
+ través de una API, se fomenta la transparencia y se empodera a los habitantes para 
+ ser agentes activos en el cuidado de su entorno. Además, estos datos históricos 
+ recopilados por la propia comunidad pueden servir para desarrollar proyectos de 
+ monitoreo y análisis mucho más avanzados a futuro, mejorando la toma de decisiones,
+  optimizando la asignación de recursos y, en última instancia, elevando la calidad de 
+  vida en la región.

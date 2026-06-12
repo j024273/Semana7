@@ -1,0 +1,10 @@
+Al iniciar el servidor por primera vez y hacer una petición GET a /reportes, 
+el resultado es un array vacío [] porque los datos se guardan en memoria y aún 
+no hemos registrado nada. 
+
+Una vez que realizo una petición POST enviando un JSON (por ejemplo, reportando 
+un daño en la infraestructura), el array se actualiza. Al hacer una nueva 
+petición GET a /reportes, el servidor ahora me devuelve un array que contiene el
+objeto JSON con la información del reporte que acabo de registrar, incluyendo 
+el "id" autogenerado. Si detengo la ejecución de Node.js, este array volverá a
+estar vacío.
